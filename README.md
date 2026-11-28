@@ -4,7 +4,7 @@ NovaRetail+ es una plataforma de comercio electrónico en Latinoamérica con mil
 
 ## **Explorando factores de comportamiento en NovaRetail+**
 
-<img width="48" height="48" src="https://img.icons8.com/clouds/100/python.png" alt="python"/> <img width="42" height="42" src="https://img.icons8.com/color/48/pandas.png" alt="pandas"/> <img width="42" height="42" src="https://img.icons8.com/color/48/numpy.png" alt="numpy"/> <img width="42" height="42" src="https://img.icons8.com/color/48/matplotlib.png" alt="matplotlib"/> <img width="42" height="42" src="https://raw.githubusercontent.com/gilbarbara/logos/refs/heads/main/logos/seaborn-icon.svg"/>
+<img width="48" height="48" src="https://img.icons8.com/clouds/100/python.png" alt="python" title="Python"/> <img width="42" height="42" src="https://img.icons8.com/color/48/pandas.png" alt="pandas" title="Pandas"/> <img width="42" height="42" src="https://img.icons8.com/color/48/numpy.png" alt="numpy" title="Numpy"/> <img width="42" height="42" src="https://img.icons8.com/color/48/matplotlib.png" alt="matplotlib" title="Matplotlib"/> <img width="42" height="42" src="https://raw.githubusercontent.com/gilbarbara/logos/refs/heads/main/logos/seaborn-icon.svg" alt="seaborn" title="Seaborn"/> <img width="42" height="42" src="https://dashboardicons.com/api/icons/external/simpleicons/scipy/brand.png" alt="scipy" title="Scipy"/>
 
 Para el cierre de este año 2024, el equipo de Crecimiento y Retención busca entender:
 
@@ -44,11 +44,25 @@ Paso |	Acción	| Resultado
   - Interpretación responsable
   - Implicaciones de negocio
 
-## **✅ Hallazgos**
+## Ejecutar el Notebook.
+
+Adjunto se encuentra el notebook: "Project_NovaRetail.ipynb" para que sea explorado en Google Colab, para ejecutar:
+
+¿Cómo ejecutar el notebook?
+1. Da click en el logo de Open in Colab <a href="https://colab.research.google.com/github/samyfs-DA/analysis-novaretail/blob/main/Project_NovaRetail.ipynb">
+<img width="151" height="29" alt="image" src="https://github.com/user-attachments/assets/929c4364-5fa9-46d3-82ac-37ccb6d6ba5b" /> </a>
+
+Los datasets ya están en este repositorio y solo debes ejecutar las celdas en orden desde la primera hasta la última (Runtime > Run all).
+
+<img width="689" height="103" alt="image" src="https://github.com/user-attachments/assets/e562c629-0cab-4fa0-b6e8-8f5f570d43a9" />
+
+Automaticamente correra todos comandos hasta el último.
+
+# **🎯 Resumen Ejecutivo**
 
 ### **Hallazgo 1 - Ingreso anual y Visitas mes**
 
-**Evidencia visual:**<br>
+**Evidencia visual:**<br><br>
 <img width="320" alt="image" src="https://github.com/user-attachments/assets/4cce27fb-12a7-455c-a229-50bf117d8e21" />
 
 **Evidencia numérica**<br>
